@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tavern Reversi — play Reversi on Gno.land (Onyx testnet)</title>
+<meta name="description" content="Tavern Reversi: on-chain Reversi duels on Gno.land. Open challenges, Elo leaderboard, optional GNOT wagers. Testnet only.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%232a1f14'/%3E%3Ccircle cx='32' cy='32' r='24' fill='%23f5e9d0'/%3E%3Ccircle cx='32' cy='32' r='24' fill='none' stroke='%23d4a24e' stroke-width='2'/%3E%3Ccircle cx='24' cy='24' r='9' fill='%23111'/%3E%3Ccircle cx='40' cy='40' r='9' fill='%23fff' stroke='%23999'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">
+    <span class="brand-mark" aria-hidden="true"><span class="disc black"></span><span class="disc white"></span></span>
+    <span class="brand-text"><strong>Tavern Reversi</strong><small>on-chain duels &middot; Gno.land &middot; Onyx testnet</small></span>
+  </a>
+  <nav class="topnav" aria-label="Main">
+    <a href="#/" data-nav="lobby">Lobby</a>
+    <a href="#/leaderboard" data-nav="leaderboard">Leaderboard</a>
+    <a href="#/profile" data-nav="profile">Players</a>
+    <a href="#/puzzle" data-nav="puzzle">Daily puzzle</a>
+    <a href="#/tournaments" data-nav="tournaments">Tournaments</a>
+    <a href="#/practice" data-nav="practice">Practice table</a>
+    <a href="#/about" data-nav="about">How to play</a>
+  </nav>
+  <div class="wallet-box">
+    <span id="net-pill" class="pill net" title="Onyx testnet status">● connecting…</span>
+    <button id="sound-btn" class="btn btn-dark btn-sm" type="button" title="Toggle sound effects" aria-pressed="true">♪ Sound on</button>
+    <button id="wallet-btn" class="btn btn-gold" type="button">Connect Adena</button>
+    <span id="wallet-addr" class="wallet-addr" hidden></span>
+  </div>
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<main id="view" aria-live="polite">
+  <div class="loading"><div class="spinner" aria-hidden="true"></div><p>Pouring the first round… fetching the tavern ledger.</p></div>
+</main>
+
+<footer class="footer">
+  <p>Tavern Reversi &middot; v2 realm <code>gno.land/r/g14355sv6x5fe3q2c60ehpj2afc7et6g2l479lt4/tavern_reversi_v2</code> and puzzles <code>…/tavern_puzzles</code> on Onyx testnet (<code>onyx-1</code>). The original v1 realm <code>…/tavern_reversi</code> stays live for the game-#1 replay.
+  Testnet only — no real funds. Moves are signed in your Adena wallet; this page never asks for a seed phrase or private key.</p>
+  <p>
+    <a id="gnoweb-link" href="https://onyx.testnets.gno.land/r/g14355sv6x5fe3q2c60ehpj2afc7et6g2l479lt4/tavern_reversi_v2" target="_blank" rel="noopener">v2 realm on gnoweb ↗</a>
+    &middot; <a href="https://onyx.testnets.gno.land/r/g14355sv6x5fe3q2c60ehpj2afc7et6g2l479lt4/tavern_puzzles" target="_blank" rel="noopener">Puzzles on gnoweb ↗</a>
+    &middot; <a href="https://onyx.testnets.gno.land/r/g14355sv6x5fe3q2c60ehpj2afc7et6g2l479lt4/tavern_reversi" target="_blank" rel="noopener">v1 realm on gnoweb ↗</a>
+    &middot; <a href="https://faucet.gno.land" target="_blank" rel="noopener">Testnet faucet ↗</a>
+    &middot; <a href="https://adena.app" target="_blank" rel="noopener">Get Adena wallet ↗</a>
+  </p>
+</footer>
+
+<!-- Transaction preview / confirm dialog -->
+<div id="tx-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="tx-modal-title">
+  <div class="modal-card">
+    <h2 id="tx-modal-title">Confirm in Adena</h2>
+    <p class="muted">Review exactly what will be signed. Adena will show the same call — check it matches before approving.</p>
+    <dl id="tx-preview" class="kv"></dl>
+    <p id="tx-status" class="tx-status" aria-live="polite"></p>
+    <div class="modal-actions">
+      <button id="tx-cancel" class="btn btn-ghost" type="button">Cancel</button>
+      <button id="tx-send" class="btn btn-gold" type="button">Sign &amp; send with Adena</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="app.js"></script>
+</body>
+</html>

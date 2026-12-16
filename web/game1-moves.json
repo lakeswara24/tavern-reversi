@@ -1,0 +1,550 @@
+{
+ "gameId": 1,
+ "source": "testnet-match/testnet-match.log (on-chain tx log, Onyx testnet, 7 Dec 2026)",
+ "black": "g14355sv6x5fe3q2c60ehpj2afc7et6g2l479lt4",
+ "white": "g1hzf54cldu53nuj7rw4kcdnuxwfgx3x9rrgtsn3",
+ "wagerUgnot": 1000000,
+ "result": "White wins 41-23",
+ "moves": [
+  {
+   "n": 1,
+   "color": "black",
+   "x": 4,
+   "y": 5,
+   "coord": "e6",
+   "flips": 1,
+   "tx": "/3s1dYRV7xxPKjuZE+jDoZzR2xViOhh3s4lSgGo6/0Q="
+  },
+  {
+   "n": 2,
+   "color": "white",
+   "x": 5,
+   "y": 5,
+   "coord": "f6",
+   "flips": 1,
+   "tx": "25Hh8ZzRw19qLCMy4jv6O+qpqoY6yY8pdp2Dz7AtXfE="
+  },
+  {
+   "n": 3,
+   "color": "black",
+   "x": 6,
+   "y": 5,
+   "coord": "g6",
+   "flips": 1,
+   "tx": "DegsV95boZW8QnzHRD1Z4EI3JKpZyE5HBcigD657MYg="
+  },
+  {
+   "n": 4,
+   "color": "white",
+   "x": 3,
+   "y": 5,
+   "coord": "d6",
+   "flips": 1,
+   "tx": "AVjt8lag1eCIJtw9mEIfYP++A/7GMxETEimenQm8h0M="
+  },
+  {
+   "n": 5,
+   "color": "black",
+   "x": 2,
+   "y": 5,
+   "coord": "c6",
+   "flips": 2,
+   "tx": "prvUYWjduHlxhJRemmAQ4i6hrXfs/RLyyTNrhA7IALA="
+  },
+  {
+   "n": 6,
+   "color": "white",
+   "x": 6,
+   "y": 6,
+   "coord": "g7",
+   "flips": 1,
+   "tx": "Xt8qUWoHKiAxXMDsuLx4UKPPJkhzHde+oDA43ZHECE0="
+  },
+  {
+   "n": 7,
+   "color": "black",
+   "x": 6,
+   "y": 7,
+   "coord": "g8",
+   "flips": 1,
+   "tx": "OD8NZb37avq1gKLFOZKnXqDjLSzFrJldmkRf0HP3yjg="
+  },
+  {
+   "n": 8,
+   "color": "white",
+   "x": 1,
+   "y": 5,
+   "coord": "b6",
+   "flips": 3,
+   "tx": "0ZIAQQnFnW9z6zhA/vh68lLC7AV+pqBFzB1or9ZIjkc="
+  },
+  {
+   "n": 9,
+   "color": "black",
+   "x": 2,
+   "y": 3,
+   "coord": "c4",
+   "flips": 1,
+   "tx": "o+POIebZ4BdLzITboQxcyRS1ZxRtZ3P1Pd92T5NVcMY="
+  },
+  {
+   "n": 10,
+   "color": "white",
+   "x": 7,
+   "y": 7,
+   "coord": "h8",
+   "flips": 1,
+   "tx": "ZlOJFFn3J6d7TyuRNor65sO3qgcC/3TXw0htxFtJHh8="
+  },
+  {
+   "n": 11,
+   "color": "black",
+   "x": 5,
+   "y": 6,
+   "coord": "f7",
+   "flips": 1,
+   "tx": "8HfS1xT68xnqjuculXhBYDyj7KoZU4LMa8o5O6rn2Ko="
+  },
+  {
+   "n": 12,
+   "color": "white",
+   "x": 4,
+   "y": 2,
+   "coord": "e3",
+   "flips": 1,
+   "tx": "J59SqZFzsGi6gVhsT4shhLK2jPzTqVmwCgNw8tSQYzU="
+  },
+  {
+   "n": 13,
+   "color": "black",
+   "x": 5,
+   "y": 1,
+   "coord": "f2",
+   "flips": 1,
+   "tx": "V+1zWIiibq0cqRcqN2E7VibCScc0ZgNiGikPWhAI1qM="
+  },
+  {
+   "n": 14,
+   "color": "white",
+   "x": 4,
+   "y": 6,
+   "coord": "e7",
+   "flips": 2,
+   "tx": "uA6l9TFoVTUojjQHmMVAnq+FIh5nG3vnfG+/MlBn6Q4="
+  },
+  {
+   "n": 15,
+   "color": "black",
+   "x": 5,
+   "y": 4,
+   "coord": "f5",
+   "flips": 1,
+   "tx": "8GhlEj/enxlX1JRouCgeTLSmn6C5VDW5kZgXyYwuh9s="
+  },
+  {
+   "n": 16,
+   "color": "white",
+   "x": 2,
+   "y": 2,
+   "coord": "c3",
+   "flips": 2,
+   "tx": "WHW1Lvz77L+PSiaAsGfGZGcjCYs/l2UOP6NRIA5S8Sc="
+  },
+  {
+   "n": 17,
+   "color": "black",
+   "x": 3,
+   "y": 2,
+   "coord": "d3",
+   "flips": 2,
+   "tx": "9wyRmXlqLmy7QLKfH65dlMqhnHlLaIupOR7mtf24B+M="
+  },
+  {
+   "n": 18,
+   "color": "white",
+   "x": 7,
+   "y": 4,
+   "coord": "h5",
+   "flips": 1,
+   "tx": "vxrBX2g2y15zc4KD4CIsvQ94GLRGknuf1MBhoFc1/mk="
+  },
+  {
+   "n": 19,
+   "color": "black",
+   "x": 1,
+   "y": 1,
+   "coord": "b2",
+   "flips": 1,
+   "tx": "crogjkWKITeN/V+cdVFAqgIJq4zg48x1DibC5Y8mMZ0="
+  },
+  {
+   "n": 20,
+   "color": "white",
+   "x": 6,
+   "y": 4,
+   "coord": "g5",
+   "flips": 1,
+   "tx": "IXxTPy8A9h+TG6CCImiam481RrFfZIG8hsJsKNxnjTA="
+  },
+  {
+   "n": 21,
+   "color": "black",
+   "x": 7,
+   "y": 6,
+   "coord": "h7",
+   "flips": 2,
+   "tx": "t2fyI6Axhl3XrP4tIPODatr/Pr3T9ZAttGyjU41sjuI="
+  },
+  {
+   "n": 22,
+   "color": "white",
+   "x": 2,
+   "y": 4,
+   "coord": "c5",
+   "flips": 1,
+   "tx": "8XnjGLjXQoOk9cRoFIxZrcrRxp5MG4WJ1ksHS9PcSXw="
+  },
+  {
+   "n": 23,
+   "color": "black",
+   "x": 0,
+   "y": 5,
+   "coord": "a6",
+   "flips": 5,
+   "tx": "ShAD6PuVy5u6vvDP8/efTamyhqf1otOkeIMuNIgsTh0="
+  },
+  {
+   "n": 24,
+   "color": "white",
+   "x": 0,
+   "y": 6,
+   "coord": "a7",
+   "flips": 1,
+   "tx": "VSC82SqxZKbLgLvjOcWb5s2c+WGYoT9+AzxM3pNcLjA="
+  },
+  {
+   "n": 25,
+   "color": "black",
+   "x": 1,
+   "y": 3,
+   "coord": "b4",
+   "flips": 1,
+   "tx": "4Gk8G0zy7KbPqJFCg+B6LLpAL2qn+Swpj1OLTPOHd3Q="
+  },
+  {
+   "n": 26,
+   "color": "white",
+   "x": 3,
+   "y": 6,
+   "coord": "d7",
+   "flips": 1,
+   "tx": "WN5VlIL95Y5YYCqvkUi4pMmgvk33w4tEu6hGhfsVsXg="
+  },
+  {
+   "n": 27,
+   "color": "black",
+   "x": 7,
+   "y": 3,
+   "coord": "h4",
+   "flips": 1,
+   "tx": "+gF3PFv5UM0yZ73Wkoc9f8M4AT3GWO5KynRQKE7jWpk="
+  },
+  {
+   "n": 28,
+   "color": "white",
+   "x": 0,
+   "y": 0,
+   "coord": "a1",
+   "flips": 3,
+   "tx": "prOAaJsQg7+YzwH+kyoCK7mj6oTymykq3wgcTlfD7+8="
+  },
+  {
+   "n": 29,
+   "color": "black",
+   "x": 2,
+   "y": 1,
+   "coord": "c2",
+   "flips": 1,
+   "tx": "Z4tUpVTJN7LsCv9D5tcjPu8zsCxl3PdS5I3lNNylKjY="
+  },
+  {
+   "n": 30,
+   "color": "white",
+   "x": 0,
+   "y": 2,
+   "coord": "a3",
+   "flips": 2,
+   "tx": "m7p4etmRXj5LimS1hsSnmieVSncgYur8MDfQFwP2iec="
+  },
+  {
+   "n": 31,
+   "color": "black",
+   "x": 1,
+   "y": 4,
+   "coord": "b5",
+   "flips": 3,
+   "tx": "k2ew2uEddX0tRC09E3JiLI5V5r3JGQeP6Cd1YX5jEjw="
+  },
+  {
+   "n": 32,
+   "color": "white",
+   "x": 7,
+   "y": 5,
+   "coord": "h6",
+   "flips": 4,
+   "tx": "N8SAWqVQ6W6I0FtFhwBnlOKd9l5QC2bcqpE2s3mew0Q="
+  },
+  {
+   "n": 33,
+   "color": "black",
+   "x": 0,
+   "y": 1,
+   "coord": "a2",
+   "flips": 1,
+   "tx": "mTvfg8Boowf16zHquskG8ATOusPZdBmx/LmYFOpHLQE="
+  },
+  {
+   "n": 34,
+   "color": "white",
+   "x": 0,
+   "y": 3,
+   "coord": "a4",
+   "flips": 2,
+   "tx": "wjRpwdan7HzD5jYlIYILFexd7FAL71K02/FXjz0b85o="
+  },
+  {
+   "n": 35,
+   "color": "black",
+   "x": 3,
+   "y": 7,
+   "coord": "d8",
+   "flips": 4,
+   "tx": "GUOi8HVX3cjT27z55T2U0UBJy4Am9KaNRce6VHDZZJc="
+  },
+  {
+   "n": 36,
+   "color": "white",
+   "x": 7,
+   "y": 2,
+   "coord": "h3",
+   "flips": 1,
+   "tx": "U02FVI+ukf+tWMF11YlzYK/PdeNHOyJgdDz//3+Vq1s="
+  },
+  {
+   "n": 37,
+   "color": "black",
+   "x": 5,
+   "y": 7,
+   "coord": "f8",
+   "flips": 1,
+   "tx": "7nm3wUVLPKbA6n7iMTnOApZfrUMvmyZitXUpLJdEKIE="
+  },
+  {
+   "n": 38,
+   "color": "white",
+   "x": 3,
+   "y": 1,
+   "coord": "d2",
+   "flips": 2,
+   "tx": "2or83eUM0+r3teir/uEIMOcjiD7Cu9EdOtyLAZGheCI="
+  },
+  {
+   "n": 39,
+   "color": "black",
+   "x": 1,
+   "y": 2,
+   "coord": "b3",
+   "flips": 2,
+   "tx": "EDe8qy24EySxylsJ9dXOFHzLcuolzZwqkoVVICRfthA="
+  },
+  {
+   "n": 40,
+   "color": "white",
+   "x": 2,
+   "y": 7,
+   "coord": "c8",
+   "flips": 1,
+   "tx": "mQY4IkAIAdlAght4oqYSpbz1VDloVaxoMmMSdSNoCwY="
+  },
+  {
+   "n": 41,
+   "color": "black",
+   "x": 0,
+   "y": 4,
+   "coord": "a5",
+   "flips": 4,
+   "tx": "qYIA9IJqlvAduWp8lBO2Lx/7uK6k4TjljHjQHiMC7n0="
+  },
+  {
+   "n": 42,
+   "color": "white",
+   "x": 4,
+   "y": 7,
+   "coord": "e8",
+   "flips": 5,
+   "tx": "qHrSIk7ARUPS9gGD/0iQJoiz4mw3f0f+qa8YVmjqtH8="
+  },
+  {
+   "n": 43,
+   "color": "black",
+   "x": 2,
+   "y": 0,
+   "coord": "c1",
+   "flips": 1,
+   "tx": "8Fx3DS9WnSQfmlEM8CoW8p2eTwktCSPMnpnSpDNTixg="
+  },
+  {
+   "n": 44,
+   "color": "white",
+   "x": 5,
+   "y": 3,
+   "coord": "f4",
+   "flips": 4,
+   "tx": "2z8MC7RssXH0v989G0HEQw63tBktWcw25U14JarbnSA="
+  },
+  {
+   "n": 45,
+   "color": "black",
+   "x": 5,
+   "y": 2,
+   "coord": "f3",
+   "flips": 1,
+   "tx": "TT873ZDndE8hoLjr8dWuY+BorJFa6bYGntykj7xLR4U="
+  },
+  {
+   "n": 46,
+   "color": "white",
+   "x": 6,
+   "y": 0,
+   "coord": "g1",
+   "flips": 2,
+   "tx": "p5+5ut8uSpxg9Zs1wcJpBtNmgeRqZL7mgBvbDpR1nno="
+  },
+  {
+   "n": 47,
+   "color": "black",
+   "x": 2,
+   "y": 6,
+   "coord": "c7",
+   "flips": 2,
+   "tx": "RSnocV7TImPm+2t4WdA1UlvpppXWg8dTB3tbV2z4EsY="
+  },
+  {
+   "n": 48,
+   "color": "white",
+   "x": 6,
+   "y": 2,
+   "coord": "g3",
+   "flips": 1,
+   "tx": "493migfoPHXo6oWzR+qHnYDhQ5+JHeK5E+zJH8yVHOw="
+  },
+  {
+   "n": 49,
+   "color": "black",
+   "x": 6,
+   "y": 3,
+   "coord": "g4",
+   "flips": 1,
+   "tx": "Q03IhDr+1Pfj4OSDAD00q76jmh2Uz41XSqtYxj31PiM="
+  },
+  {
+   "n": 50,
+   "color": "white",
+   "x": 1,
+   "y": 0,
+   "coord": "b1",
+   "flips": 3,
+   "tx": "CnP68TgiJg9/vpuOKqwZj9Zosipd7n0A8xwmNGR0Zbg="
+  },
+  {
+   "n": 51,
+   "color": "black",
+   "x": 0,
+   "y": 7,
+   "coord": "a8",
+   "flips": 1,
+   "tx": "E6HPouvD8Gq97zM3R4s355ATUmM3e+74tNabvL859ss="
+  },
+  {
+   "n": 52,
+   "color": "white",
+   "x": 1,
+   "y": 6,
+   "coord": "b7",
+   "flips": 8,
+   "tx": "ozV6t5UrCjo8S2XBTRxh1Xtuuwesmbykv52fit1PTFg="
+  },
+  {
+   "n": 53,
+   "color": "black",
+   "x": 4,
+   "y": 1,
+   "coord": "e2",
+   "flips": 4,
+   "tx": "Zc8YmaR76EFmaTRpJ/zlB19MzMzeRvJCOZY61chGkyI="
+  },
+  {
+   "n": 54,
+   "color": "white",
+   "x": 4,
+   "y": 0,
+   "coord": "e1",
+   "flips": 6,
+   "tx": "+HvC6sfGPoqSj9P+siAAsigmBcEXpNy22QUWCpb7+U4="
+  },
+  {
+   "n": 55,
+   "color": "black",
+   "x": 1,
+   "y": 7,
+   "coord": "b8",
+   "flips": 1,
+   "tx": "DYv0egCfYSkBUpuZNXybjoSKR8LHHvdruz4bGhqtLig="
+  },
+  {
+   "n": 56,
+   "color": "white",
+   "x": 6,
+   "y": 1,
+   "coord": "g2",
+   "flips": 1,
+   "tx": "HeCWNlPloafNGmrxFU3uQ0WyAY3zX87XX+CCyL9bxgw="
+  },
+  {
+   "n": 57,
+   "color": "black",
+   "x": 3,
+   "y": 0,
+   "coord": "d1",
+   "flips": 5,
+   "tx": "QHIbMd0N7P+aQEs8jLO2f35K4OpAAkW2EGsdPyIgO2A="
+  },
+  {
+   "n": 58,
+   "color": "white",
+   "x": 5,
+   "y": 0,
+   "coord": "f1",
+   "flips": 3,
+   "tx": "VVS5jDh75TINn7vMIQrEe3Z+vKoTJfmNVMQQwmhaIFI="
+  },
+  {
+   "n": 59,
+   "color": "black",
+   "x": 7,
+   "y": 0,
+   "coord": "h1",
+   "flips": 4,
+   "tx": "UA0Yi5XIHVgn4OFCiySDce+2egiIgD2UXiRkRfTrtTw="
+  },
+  {
+   "n": 60,
+   "color": "white",
+   "x": 7,
+   "y": 1,
+   "coord": "h2",
+   "flips": 1,
+   "tx": "UpYYl7vhuyn83Yok61nd5FAfiDiHCsBNlBLpGd2bPOQ="
+  }
+ ]
+}
